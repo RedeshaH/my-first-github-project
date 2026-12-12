@@ -1,0 +1,14 @@
+name: My First GitHub Action
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    env:
+      GREETING: Hello
+    steps:
+      - name: Print a message
+        run: echo "$GREETING from GitHub Actions!"
